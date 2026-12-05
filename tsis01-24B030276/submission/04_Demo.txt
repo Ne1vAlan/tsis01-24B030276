@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24B030276.freedev.app
 Commit: v1.0
 Test credentials: see submission form / not required
-Known limitations:
+Known limitations: Static client-side hosting on InfinityFree without backend form processing; single-page translation dictionary stored in src/app.js.

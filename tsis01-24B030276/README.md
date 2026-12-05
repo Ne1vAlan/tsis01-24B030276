@@ -13,7 +13,7 @@ University: Kazakh-British Technical University (KBTU)
 Major: Information Systems 
 
 ## Links
-Live Website (HTTPS): https://_______.freedev.app
+Live Website (HTTPS): https://24B030276.freedev.app
 
 Public GitHub Repository: https://github.com/Ne1vAlan/tsis01-24B030276
 

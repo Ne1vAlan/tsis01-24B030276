@@ -1,17 +1,20 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B030276",
+  "full_name": "Aimurzayev Alan",
+  "group": "Tue, 16–19",
+  "site_url": "https://24B030276.freedev.app",
+  "repo_url": "https://github.com/Ne1vAlan/tsis01-24B030276",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Google Gemini",
+  "vibe_project_url": "https://gemini.google.com",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Static client-side hosting on InfinityFree without backend form processing",
+    "Single-page translation dictionary stored in src/app.js"
+  ]
 }
