@@ -12,7 +12,7 @@ const translations = {
     navContact: "Contact",
     navPrivacy: "Privacy",
     heroBadge: "Kazakh-British Technical University",
-    heroTitle: "Hello, I am a Software Engineering Student at KBTU",
+    heroTitle: "Aimurzayev Alan",
     heroSummary:
       "I build reliable web applications, study modern software engineering workflows, and apply structured testing and AI-assisted development practices.",
     eduHeading: "Education",
@@ -74,7 +74,7 @@ const translations = {
     navContact: "Контакты",
     navPrivacy: "Приватность",
     heroBadge: "Казахстанско-Британский Технический Университет",
-    heroTitle: "Привет, я студент КБТУ по направлению программной инженерии",
+    heroTitle: "Aimurzayev Alan",
     heroSummary:
       "Я разрабатываю надёжные веб-приложения, изучаю современные процессы программной инженерии и применяю структурированное тестирование и разработку с ИИ.",
     eduHeading: "Образование",
@@ -136,7 +136,7 @@ const translations = {
     navContact: "Байланыс",
     navPrivacy: "Құпиялылық",
     heroBadge: "Қазақстан-Британ Техникалық Университеті",
-    heroTitle: "Сәлем, мен ҚБТУ-дың бағдарламалық инженерия студентімін",
+    heroTitle: "Aimurzayev Alan",
     heroSummary:
       "Мен сенімді веб-қосымшалар жасаймын, заманауи бағдарламалық инженерия үдерістерін зерттеймін және құрылымдалған тестілеу мен ЖИ-көмекші тәжірибелерін қолданамын.",
     eduHeading: "Білімім",
