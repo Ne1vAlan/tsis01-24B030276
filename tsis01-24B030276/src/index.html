@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KBTU Student Portfolio — Software Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#intro" class="brand" data-i18n="brandName">Student Portfolio</a>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn active" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" data-testid="menu" aria-expanded="false" aria-controls="primary-nav" data-i18n="menuLabel">
+          Menu
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#intro" data-i18n="navIntro">Intro</a>
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#subjects" data-i18n="navSubjects">Subjects</a>
+        <a href="#activities" data-i18n="navActivities">Activities</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#plans" data-i18n="navPlans">Plans</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. INTRO -->
+    <section id="intro" data-section="intro" class="card hero-section">
+      <div class="hero-content">
+        <img
+          src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='20' fill='%231e3a8a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='34' font-weight='bold'%3EKBTU%3C/text%3E%3C/svg%3E"
+          alt="Student academic monogram emblem"
+          class="avatar-img"
+          width="96"
+          height="96"
+        >
+        <div>
+          <p class="eyebrow" data-i18n="heroBadge">Kazakh-British Technical University</p>
+          <h1 data-i18n="heroTitle">Hello, I am a Software Engineering Student at KBTU</h1>
+          <p class="lead" data-i18n="heroSummary">
+            I build reliable web applications, study modern software engineering workflows, and apply structured testing and AI-assisted development practices.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EDUCATION -->
+    <section id="education" data-section="education" class="card">
+      <h2 data-i18n="eduHeading">Education</h2>
+      <div class="grid-2">
+        <article class="sub-card">
+          <h3 data-i18n="eduUniTitle">Kazakh-British Technical University (KBTU)</h3>
+          <p class="meta" data-i18n="eduUniMeta">Bachelor of Engineering &amp; Technology — Information Systems / Computer Science</p>
+          <p data-i18n="eduUniDesc">
+            Studying core computer science foundations, software architecture, databases, algorithms, and AI-driven engineering practices in Almaty.
+          </p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="eduSchoolTitle">Previous High School</h3>
+          <p class="meta" data-i18n="eduSchoolMeta">Specialized Lyceum / High School Graduate (Physics &amp; Mathematics Track)</p>
+          <p data-i18n="eduSchoolDesc">
+            Completed secondary education with a strong emphasis on mathematics, informatics, and analytical problem-solving.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. COMPLETED SUBJECTS -->
+    <section id="subjects" data-section="subjects" class="card">
+      <h2 data-i18n="subjHeading">Completed Subjects</h2>
+      <div class="grid-2">
+        <article class="sub-card">
+          <h3 data-i18n="subj1Title">Software Engineering</h3>
+          <p data-i18n="subj1Desc">Requirements engineering, UML modeling, Agile iterations, automated testing, and traceable AI-assisted workflows.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="subj2Title">Algorithms &amp; Data Structures</h3>
+          <p data-i18n="subj2Desc">Asymptotic complexity analysis, trees, graphs, dynamic programming, and deterministic problem solving.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="subj3Title">Web Technologies</h3>
+          <p data-i18n="subj3Desc">Semantic HTML5, responsive CSS3 layouts, modular JavaScript, accessibility standards, and HTTPS deployment.</p>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="subj4Title">Database Systems</h3>
+          <p data-i18n="subj4Desc">Relational schema normalization, SQL querying, indexing strategies, and data integrity constraints.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. ACTIVITIES & ACHIEVEMENTS -->
+    <section id="activities" data-section="activities" class="card">
+      <h2 data-i18n="actHeading">Hobbies, Achievements &amp; Extracurricular Activities</h2>
+      <ul class="clean-list">
+        <li data-i18n="act1">Participating in university coding hackathons and algorithmic problem-solving contests.</li>
+        <li data-i18n="act2">Member of student tech community workshops focused on web development and Git collaboration.</li>
+        <li data-i18n="act3">Hobbies include reading technical literature, chess, football, and exploring minimalist UI design.</li>
+      </ul>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects" data-section="projects" class="card">
+      <h2 data-i18n="projHeading">Projects &amp; Evidence of Skills</h2>
+      <div class="grid-2">
+        <article class="sub-card">
+          <h3 data-i18n="proj1Title">Smart Campus Room Availability Checker</h3>
+          <p data-i18n="proj1Desc">
+            Deterministic room booking validation engine and responsive interface verifying interval bounds, duration caps, and non-overlapping schedules.
+          </p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="projLink">View Public GitHub Profile &rarr;</a>
+        </article>
+        <article class="sub-card">
+          <h3 data-i18n="proj2Title">Trilingual Personal Engineering Portfolio</h3>
+          <p data-i18n="proj2Desc">
+            Accessible, zero-dependency static web portfolio supporting Kazakh, Russian, and English with full requirements and test traceability.
+          </p>
+          <a href="#intro" class="text-link" data-i18n="projLiveLink">Live HTTPS Deployment &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. FUTURE PLANS -->
+    <section id="plans" data-section="plans" class="card">
+      <h2 data-i18n="plansHeading">Future Study &amp; Career Plans</h2>
+      <p data-i18n="plansDesc">
+        My near-term goal is to complete a software engineering internship where I can contribute to production backend and full-stack systems. Long-term, I plan to deepen my expertise in distributed systems and reliable AI-assisted software architecture while graduating with strong academic standing from KBTU.
+      </p>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact" data-section="contact" class="card">
+      <h2 data-i18n="contactHeading">Contact &amp; Professional Links</h2>
+      <p data-i18n="contactDesc">Feel free to connect via my public developer profiles below:</p>
+      <div class="contact-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-link">GitHub</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-link">LinkedIn</a>
+        <a href="mailto:student.portfolio@kbtu.kz" class="btn-link" data-i18n="contactEmailLabel">Academic Email</a>
+      </div>
+    </section>
+
+    <!-- 8. PRIVACY -->
+    <section id="privacy" data-section="privacy" class="card privacy-card">
+      <h2 data-i18n="privacyHeading">Privacy Statement</h2>
+      <p data-i18n="privacyDesc">
+        This static personal website collects zero cookies, uses no third-party analytics trackers, and stores no visitor personal data. Only your selected interface language (kk, ru, or en) is saved locally in your browser storage. No sensitive personal identifiers are published on this site.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footerText">&copy; 2026 KBTU Student Portfolio. Built with semantic HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
