@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between kk ru and en on every main page,high,1
+FR-02,FR,,Site displays home introduction and educational background including KBTU major and high school,high,1
+FR-03,FR,,Site presents completed subjects portfolio with accurate course descriptions,high,1
+FR-04,FR,,Site displays hobbies achievements and extracurricular activities,medium,1
+FR-05,FR,,Site showcases personal projects and technical skills with safe public links,high,1
+FR-06,FR,,Site presents future study and career plans,medium,1
+FR-07,FR,,Site provides safe contact methods and a clear privacy statement without exposing private PII,high,2
+FR-08,FR,,Mobile navigation menu opens and closes cleanly on narrow screens exposing language controls,high,2
+NFR-01,NFR,,All pages use UTF-8 encoding and update html lang attribute dynamically on language switch,high,1
+NFR-02,NFR,,Layout renders responsively without horizontal scrolling on a 375px wide mobile viewport,high,2
+NFR-03,NFR,,All images include meaningful descriptive alt text for screen reader accessibility,medium,2
+NFR-04,NFR,,Interactive controls support keyboard navigation and visible focus indicators,medium,2
+NFR-05,NFR,,All pages and assets load exclusively over HTTPS with zero broken links or console errors,high,2
+NFR-06,NFR,,Content is separated from presentation in clean maintainable HTML CSS and JS files,medium,1
+US-01,US,FR-01,As a visitor I want to switch between Kazakh Russian and English so that I can read the website in my preferred language,high,1
+US-02,US,FR-02,As a recruiter I want to view the student's KBTU major and high school background so that I can assess their academic foundation,high,1
+US-03,US,FR-03,As an instructor I want to review completed subjects and technical projects so that I can verify practical engineering skills,high,1
+US-04,US,FR-04,As a visitor I want to explore extracurricular activities and future plans so that I can understand the student's broader interests and goals,medium,1
+US-05,US,FR-08,As a mobile user I want to access navigation and language buttons on a 375px screen without horizontal scrolling so that I can browse comfortably,high,2
+US-06,US,FR-07,As a visitor I want to find safe contact links and a privacy notice so that I can reach out without the student exposing sensitive personal data,high,2
+AC-01,AC,US-01,"Given any main page, When I click lang-kk lang-ru or lang-en, Then all visible text updates to that language and html lang matches",high,1
+AC-02,AC,US-02,"Given the education section, When I view the page in any language, Then KBTU university name major and previous high school are clearly shown",high,1
+AC-03,AC,US-03,"Given the subjects and projects sections, When I inspect them, Then completed courses and project descriptions appear accurately without placeholder text",high,1
+AC-04,AC,US-04,"Given the activities and plans sections, When I navigate to them, Then hobbies achievements and future career plans are visible in all three languages",medium,1
+AC-05,AC,US-05,"Given a 375px wide mobile viewport, When I open the menu and browse all sections, Then there is zero horizontal overflow and all buttons are tappable",high,2
+AC-06,AC,US-06,"Given the contact and privacy sections, When I inspect the page, Then safe contact links and privacy notice are present with zero phone numbers or home addresses",high,2
