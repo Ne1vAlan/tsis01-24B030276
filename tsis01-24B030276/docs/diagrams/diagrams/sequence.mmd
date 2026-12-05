@@ -1,0 +1,15 @@
+sequenceDiagram
+    actor Visitor
+    participant HeaderUI as Header / Mobile Menu
+    participant i18nEngine as Localization Controller (i18n.js)
+    participant LocalStore as localStorage
+    participant DOM as Document DOM
+
+    Visitor->>HeaderUI: Clicks language button (data-testid="lang-kk" | "lang-ru" | "lang-en")
+    HeaderUI->>i18nEngine: setLanguage(langCode)
+    i18nEngine->>i18nEngine: Validate langCode in ['kk', 'ru', 'en']
+    i18nEngine->>DOM: Set document.documentElement.lang = langCode
+    i18nEngine->>DOM: Update all [data-i18n] nodes & aria-label / alt attributes
+    i18nEngine->>DOM: Update active button aria-pressed state
+    i18nEngine->>LocalStore: Save preferred_lang = langCode (try/catch safe)
+    DOM-->>Visitor: Renders complete translated page without reload

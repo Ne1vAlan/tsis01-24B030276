@@ -1,0 +1,29 @@
+classDiagram
+    class IndexHTML {
+        +lang attribute (kk|ru|en)
+        +meta charset="utf-8"
+        +meta viewport
+        +8 semantic data-section blocks
+        +language buttons (data-testid)
+    }
+    class StylesCSS {
+        +CSS custom properties (theme tokens)
+        +Mobile-first 375px single-column rules
+        +Desktop 2-column responsive grid
+        +Accessible focus-visible outlines
+    }
+    class TranslationsData {
+        +kk dictionary object
+        +ru dictionary object
+        +en dictionary object
+    }
+    class AppControllerJS {
+        +initApp()
+        +setLanguage(lang)
+        +toggleMobileMenu()
+        +syncActiveNavHighlight()
+    }
+
+    IndexHTML --> StylesCSS : styled by
+    IndexHTML --> AppControllerJS : binds DOM events
+    AppControllerJS --> TranslationsData : reads localized strings
